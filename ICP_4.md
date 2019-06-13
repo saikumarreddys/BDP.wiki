@@ -43,8 +43,26 @@ Queries and Outputs:
 5.Which country got medals for Shooting, year wise classification?
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP_4/Screenshots/olympics5thquery.JPG)
 
+
+Configurations:
+
+Methods to access HIVE through cloudera:
+
+Method 1
+
+    Open HIVE from the terminal by giving the command "hive" 
+
+Method 2
+
+    Launch Cloudera Manager Express using the command in terminal "/sudo/home/cloudera/cloudera-manager --Express --force"
+
+    Open Cloudera manager from the web browser and start all the services.(Check for the green circles behind all services)
+
+
 Limitations:
+
 1.Limited subquery support.
+
 2.Latency is generally high.
 
 References:
