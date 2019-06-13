@@ -12,6 +12,8 @@ Bonus:
 
 4.Use where clause as condition in both Data.
 
+Features:
+
 Queries and Outputs:
 1.what is the total amount of petrol in volume sold by every distributor?
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP_4/Screenshots/petrol1stquery.JPG)
@@ -41,10 +43,15 @@ Queries and Outputs:
 5.Which country got medals for Shooting, year wise classification?
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP_4/Screenshots/olympics5thquery.JPG)
 
-Configurations:
+Limitations:
+1.Limited subquery support.
+2.Latency is generally high.
 
-Launch Cloudera Manager Express using the command in terminal as /sudo/home/cloudera/cloudera-manager --Express --force
+References:
+1.https://hadoop.apache.org/docs/r1.2.1/mapred_tutorial.html
 
-Open Cloudera manager from web browser and start all the services.
+2.https://hive.apache.org/
+
+
 
 
