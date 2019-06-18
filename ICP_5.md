@@ -1,3 +1,15 @@
+ICP5:
+
+Problem Statements:
+1.Use Sqoop to import and export mySQL Tables to HDFS.
+2.Create Hive Tables through HQL Script , Use Sqoop to import and export tables to Relational Databases
+3.Perform three queries from databases.
+
+Bonus:
+1.Save your queries results into Hive Table.
+2.Use complex datatypes for your queries.
+
+
 Use Case1:
 
 SQL to HDFS:
@@ -95,6 +107,17 @@ Statistics:
 hive> analyze table employees compute statistics;
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP5/Screenshots/ICP5_usecase3statistics.JPG)
+
+
+Configurations:
+
+1.mysql -u root -pcloudera.
+2.hive
+
+Limitations:
+
+1.Exporting complex data types into SQL is difficult.
+2.Sub querying is limited in hive.
 
 
 
