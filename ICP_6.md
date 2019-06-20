@@ -21,6 +21,7 @@ Configurations:
 4.solrctl collection --create newcollection -s 1
 
 Use Case 1:
+
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP61stdatasetauthorcsv.JPG)
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP61stdatasetgenrecsv.JPG)
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP61stdatasetinstockcsv.JPG)
@@ -28,6 +29,7 @@ Use Case 1:
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP61stdatasetseriescsv.JPG)
 
 Use Case 2:
+
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP62nddatasetquery1.PNG)
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP62nddatasetquery2.PNG)
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP62nddatasetquery3.PNG)
@@ -35,8 +37,15 @@ Use Case 2:
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP62nddatasetquery5.PNG)
 
 Bonus:
+
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP6Bonus1.JPG)
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP6/Screenshots/ICP6Bonus2.JPG)
+
+Features:
+
+1.Advanced Full-Text Search Capabilities
+
+2.Highly Scalable and Fault Tolerant
 
 Limitations:
 
