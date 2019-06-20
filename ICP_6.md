@@ -47,4 +47,5 @@ Limitations:
 References:
 
 1.https://www.cloudera.com/documentation/enterprise/5-12-x/topics/search_deploy_search_solrcloud.html
+
 2.https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html
