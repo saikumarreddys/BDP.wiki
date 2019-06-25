@@ -70,6 +70,16 @@ COPY books (book_id, category, title, author, publisher, pub_date, number_pages)
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/ICP7/Screenshots/ICP7BonusUpdatequery.JPG)
 
+
+
+Configurations:
+
+1.Download the latest Cassandra version from Apache Cassandra website and set the environment variables.
+2.Update cassandra.bat and nodetool.bat with java Home.
+3.check for java version and python version(preferably 2.7).
+4.open "cmd" in Administrator mode, and execute "cassandra.bat -f" under cassandra /bin folder.
+5.Execute "cqlsh" and start executing the commands.
+
 Limitations:
 
 1.No Ad-Hoc Queries
