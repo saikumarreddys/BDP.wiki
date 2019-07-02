@@ -10,6 +10,7 @@ Configurations:
 Intellij:
 
 1.Create a new project and add scala class files to it.
+
 2.Update build.sbt file with versions.
 
 UseCase1:
