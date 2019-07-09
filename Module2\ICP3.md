@@ -5,22 +5,31 @@
 **Part –1:**
 
 1.Import the dataset and create data framesdirectly on import.
+
 2.Save data to file.
+
 3.Check for Duplicate records in the dataset.
+
 4.Apply Union operation on the dataset and order the output by CountryName alphabetically. 
+
 5.Use Groupby Query based ontreatment.
 
 **Part –2:**
 
 1.Apply the basic queries related to Joins and aggregate functions (at least 2)
+
 2.Write a query to fetch 13th Row in the dataset.
 
 **Part –3:(bonus)**
 
 1.Write aparseLinemethod to split the comma-delimited row and create a Data frame.
+
+
 2.Show difference between SQLcontext and HiveContext using data frames.Create hive table import the dataset to hive table and import the data as data frames.
 
-1.**Import the dataset and create data frames directly on import. **
+
+**1.Import the dataset and create data frames directly on import.**
+
 
 spark = SparkSession \
     .builder \
@@ -34,6 +43,7 @@ df.show()
 
 2.**Save data to file.**
 
+
 df.write.csv("C:\\Users\\S V S K REDDY\\Downloads\\output.csv");
 
 
@@ -43,6 +53,7 @@ df.dropDuplicates()
 df.show()
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP32.JPG)
+
 
 4.**Apply Union operation on the dataset and order the output by CountryName alphabetically. **
 
@@ -55,6 +66,7 @@ unionDf.orderBy('Country').show()
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP33.JPG)
 
+
 5.**Use Groupby Query based ontreatment.**
 
 df.groupBy("treatment").count().show()
@@ -65,6 +77,7 @@ df.groupBy("treatment").count().show()
 **Part-2:**
 
 **1.Apply the basic queries related to Joins and aggregate functions (at least 2)**
+
 
 sqlDF = spark.sql("SELECT max(`Age`) FROM survey")
 sqlDF.show()
