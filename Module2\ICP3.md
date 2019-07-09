@@ -1,8 +1,8 @@
-ICP 3:
+**ICP 3:**
 
-Problem Statement:
+**Problem Statement:**
 
-Part –1:
+**Part –1:**
 
 1.Import the dataset and create data framesdirectly on import.
 2.Save data to file.
@@ -10,12 +10,12 @@ Part –1:
 4.Apply Union operation on the dataset and order the output by CountryName alphabetically. 
 5.Use Groupby Query based ontreatment.
 
-Part –2:
+**Part –2:**
 
 1.Apply the basic queries related to Joins and aggregate functions (at least 2)
 2.Write a query to fetch 13th Row in the dataset.
 
-Part –3:(bonus)
+**Part –3:(bonus)**
 
 1.Write aparseLinemethod to split the comma-delimited row and create a Data frame.
 2.Show difference between SQLcontext and HiveContext using data frames.Create hive table import the dataset to hive table and import the data as data frames.
@@ -30,7 +30,7 @@ spark = SparkSession \
 sc = SparkContext.getOrCreate()
 df = spark.read.csv("C:\\Users\\S V S K REDDY\\Downloads\\survey.csv", header=True);
 df.show()
-
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP31.JPG)
 
 2.**Save data to file.**
 
@@ -42,6 +42,8 @@ df.write.csv("C:\\Users\\S V S K REDDY\\Downloads\\output.csv");
 df.dropDuplicates()
 df.show()
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP32.JPG)
+
 4.**Apply Union operation on the dataset and order the output by CountryName alphabetically. **
 
 df1 = df.limit(5)
@@ -51,14 +53,18 @@ unionDf.show()
 
 unionDf.orderBy('Country').show()
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP33.JPG)
+
 5.**Use Groupby Query based ontreatment.**
 
 df.groupBy("treatment").count().show()
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP34.JPG)
+
 
 **Part-2:**
 
-1.Apply the basic queries related to Joins and aggregate functions (at least 2)
+**1.Apply the basic queries related to Joins and aggregate functions (at least 2)**
 
 sqlDF = spark.sql("SELECT max(`Age`) FROM survey")
 sqlDF.show()
@@ -72,12 +78,17 @@ sqlDF.show()
 sqlDF = spark.sql("SELECT min(`Age`) FROM survey")
 sqlDF.show()
 
-2.Write a query to fetch 13th Row in the dataset. 
+
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP35.JPG)
+
+**2.Write a query to fetch 13th Row in the dataset. **
 
 df13=df.take(13)
 print(df13[-1])
 
-Bonus:
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP36.JPG)
+
+**Bonus:**
 
 def getdata():
     return pd.read_csv("C:\\Users\\Kruthika\\PycharmProjects\\M2_ICP_3\\survey.csv",sep=',')
@@ -86,5 +97,8 @@ dfd.registerTempTable("survey")
 df.createOrReplaceTempView("survey")
 #df.registerTempTable("survey")
 
-Limitations:
+**Limitations:**
 
+1.It is not type safe.
+
+2.Domain object cannot be regenerated from it.
