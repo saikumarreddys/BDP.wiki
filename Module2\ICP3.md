@@ -81,12 +81,25 @@ sqlDF.show()
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP35.JPG)
 
+
+
+
+**Join:**
+
+joined_df = df1.join(df2, df1.Country == df2.Country)
+joined_df.show()
+
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP36.JPG)
+
+
 **2.Write a query to fetch 13th Row in the dataset. **
 
 df13=df.take(13)
 print(df13[-1])
 
-![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP36.JPG)
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP3/Screenshots/M2ICP38.JPG)
+
+
 
 **Bonus:**
 
