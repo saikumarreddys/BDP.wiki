@@ -1,8 +1,8 @@
-ICP5:
+**ICP5:**
 
-Graph Frames and GraphX:
+**Graph Frames and GraphX:**
 
-Part –1:
+**Part –1:**
 
 1.Import the dataset as a csv file and create data framesdirectly on importthan create graph out of the data frame created.
 
@@ -26,22 +26,25 @@ Part –1:
 
 11.Apply the motif findings.
 
-Bonus
+**Bonus**
 
 1.Vertex degree.
 
 2.what are the most common destinations in the dataset from location to location.
 
-3. what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
+3.what is the station with the highest ratio of in degrees but fewest out degrees. As in, what station acts as almost a pure trip sink. A station where trips end at but rarely start from.
 
 4.Save graphs generated to a file.
 
-Configurations:
 
 
+**Configurations:**
 
+1.Download the jar file and place it in the project directory
 
+  https://spark-packages.org/package/graphframes/graphframes
 
+2.Update the version in the build.sbt file
 
 
 
@@ -63,6 +66,8 @@ Configurations:
 
 5.Output DataFrame
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP5/Screenshots/dataframeoutput.PNG)
+
 6.Create Vertices.
 
 ![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP5/Screenshots/6.PNG)
@@ -73,6 +78,7 @@ Configurations:
 
 8.Show some edges
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP5/Screenshots/Edges.PNG)
 
 
 9.Vertex in-Degree
@@ -85,9 +91,9 @@ Configurations:
 
 11.Apply the motif findings.
 
+![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP5/Screenshots/Motifoutput.PNG)
 
-
-Bonus1:
+**Bonus1:**
 
 1.Vertex degree
 
@@ -106,8 +112,19 @@ Bonus1:
 ![](https://github.com/saikumarreddys/BDP/blob/master/Module2/ICP5/Screenshots/Bonus4.PNG)
 
 
-Limitations:
+**Features:**
 
+1.Python, Java & Scala APIs: GraphFrames provide uniform APIs for all 3 languages. For the first time, all algorithms in GraphX are available from Python & Java.
+
+2.Powerful queries: GraphFrames allow users to phrase queries in the familiar, powerful APIs of Spark SQL and DataFrames.
+
+3.Saving & loading graphs: GraphFrames fully support DataFrame data sources, allowing writing and reading graphs using many formats like Parquet, JSON, and CSV.
+
+**Limitations:**
+
+1.Apache Spark GraphX is ment to execute graph statistical functions such as PageRank. It is not ment to store and query information such as names and addresses.
+
+2.It is based on immutable spark RDDs.
 
 
 
